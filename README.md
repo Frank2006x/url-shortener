@@ -67,7 +67,7 @@ Create a shortened URL from a long URL.
 curl -X POST http://localhost:3000/shorten -H "Content-Type: application/json" -d "{\"longUrl\":\"https://www.example.com\"}"
 ```
 
-![POST /shorten Example](1.png)
+![POST /shorten Example](https://github.com/Frank2006x/url-shortener/blob/main/image/1.png)
 
 #### 2. Redirect to Original URL
 
@@ -104,7 +104,7 @@ Retrieve statistics for a shortened URL.
 curl http://localhost:3000/stats/abc123
 ```
 
-![GET /stats/:code Example](3.png)
+![GET /stats/:code Example](https://github.com/Frank2006x/url-shortener/blob/main/image/3.png)
 
 ## Data Storage
 
